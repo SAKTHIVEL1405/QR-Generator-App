@@ -61,12 +61,12 @@
   </div>
 
   <script>
-    let qr; // global variable to store QR instance
+    let qr; 
 
     function generateQR() {
       const text = document.getElementById("text").value;
       const qrContainer = document.getElementById("qrcode");
-      qrContainer.innerHTML = ""; // Clear previous QR
+      qrContainer.innerHTML = ""; 
 
       if (text.trim() !== "") {
         qr = new QRCode(qrContainer, {
